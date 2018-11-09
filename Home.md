@@ -13,6 +13,5 @@ We are currently developing Version 1 prototype.
 
 ## **Inspiration**  
 
-[Click Here!](https://github.com/starryEcliipse/stickman_dance/wiki/UML)  
-
+[Click Here!](https://github.com/starryEcliipse/stickman_dance/wiki/Inspiration)  
 
