@@ -9,7 +9,7 @@ We are currently developing Version 1 prototype.
 
 ## **The Dev Team**  
 
-[Click Here!](https://github.com/starryEcliipse/stickman_dance/wiki/UML)  
+[Click Here!](https://github.com/starryEcliipse/stickman_dance/wiki/Developers)  
 
 ## **Inspiration**  
 
